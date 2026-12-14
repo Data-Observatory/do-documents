@@ -10,7 +10,7 @@ Ponemos a disposición de la ciudadanía los documentos que dan cuenta de nuestr
 |---|---|---|---|---|---|
 | Convenio ANID vigente | Convenio de transferencia de recursos entre Data Observatory y la Agencia Nacional de Investigación y Desarrollo (ANID). | Convenios | 2021–2022 | PDF | [2 archivos](#convenio-anid-vigente) |
 | Estatutos | Estatutos de la Fundación Data Observatory que definen su objeto, gobernanza, organización y funcionamiento institucional. | Gobernanza | 2025 | PDF | [Descargar](docs/02-estatutos/20251125_Estatutos_DataObservatory.pdf) |
-| Memoria DO 2025 | Reporte anual de la Fundación Data Observatory. | Gestión | 2025 | PDF | [Descargar](docs/03-memoria/Memoria_Institucional_DO_2025.pdf) |
+| Memoria DO 2025 | Reporte anual de la Fundación Data Observatory. | Gestión | 2025 | PDF | [Descargar](docs/03-memoria-do/Memoria_Institucional_DO_2025.pdf) |
 | Estados financieros | Estados financieros anuales de Data Observatory, de 2019 a 2025. | Información financiera | 2019–2025 | PDF | [7 archivos](#estados-financieros) |
 | Balance general | Balance general anual de Data Observatory, de 2019 a 2025. | Información financiera | 2019–2025 | PDF | [7 archivos](#balance-general) |
 
